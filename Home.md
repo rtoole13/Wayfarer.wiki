@@ -4,9 +4,7 @@ Welcome to the Wayfarer wiki!
 Issue tags in commit message:  
 
 fix #xxx  
-
 fixes #xxx  
-
 fixed #xxx  
 
 close #xxx  
